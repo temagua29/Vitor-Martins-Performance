@@ -65,4 +65,3 @@ Lighthouse 13.7.0 em servidor HTTP local, com os perfis mobile e desktop.
 | Boas práticas | 100 | 100 |
 | SEO | 100 | 100 |
 | Navegação por agentes | 100 | 100 |
-
